@@ -1,0 +1,14 @@
+{
+  "output_file": "results.jsonl",
+  "timestamp": "20260630_224620",
+  "n_tasks": 1,
+  "n_repeats": 3,
+  "total_iterations": 3,
+  "lines_written": 3,
+  "include_traces": true,
+  "include_config": true,
+  "include_eval": true,
+  "include_task": true,
+  "include_usage": true,
+  "validation_enabled": true
+}

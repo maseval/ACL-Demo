@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>masevaldemo.ipynb</title>
+  <style>{{ pygments_css|safe }}</style>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-left">
+      <span class="jp-logo">◆</span>
+      <span class="nb-name">masevaldemo.ipynb</span>
+      <span class="nb-sub">MASEval demo</span>
+    </div>
+    <div class="toolbar-right">
+      <button id="run-all" class="tb-btn primary">▶▶&nbsp;Run all</button>
+      <button id="reset" class="tb-btn">⟳&nbsp;Reset</button>
+    </div>
+  </header>
+
+  <main id="cells" class="notebook"></main>
+
+  <footer class="honest">
+    <div class="honest-badge">honest moment</div>
+    <p>
+      Conference Wi&#8209;Fi has an infamous reputation, and this laptop can't run local
+      models, so we didn't want to gamble this live demo on a real run. The notebook above
+      was <strong>pre&#8209;recorded</strong>. Everything you see is real, though: the results
+      are <strong>100% genuine MASEval output</strong> and the dashboard renders the
+      <strong>real logfiles</strong>. We just ran the experiment three days ago instead of
+      fighting the Wi&#8209;Fi at our ACL&#8209;Demo poster session today.
+    </p>
+    <p class="honest-link">
+      The full, runnable demo is on GitHub &rarr;
+      <a href="https://github.com/maseval/ACL-Demo" target="_blank" rel="noopener">github.com/maseval/ACL-Demo</a>
+    </p>
+  </footer>
+
+  <script>const CELLS = {{ cells_json|safe }};</script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

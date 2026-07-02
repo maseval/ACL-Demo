@@ -1,0 +1,28 @@
+[project]
+name = "masevaldemo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "maseval[smolagents]",
+    "litellm",
+]
+
+[tool.uv.sources]
+maseval = { git = "https://github.com/parameterlab/MASEval.git", rev = "fafa1bd4db6c7443d304a78239fe290ff65f77fc" }
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+    "nbconvert>=7.17.1",
+    "nbformat>=5.10.4",
+    "pytest>=9.1.1",
+    "segno>=1.6",
+]
+# the fake-notebook presenter site (site/app.py)
+site = [
+    "flask>=3.0",
+    "markdown>=3.5",
+    "pygments>=2.17",
+]
